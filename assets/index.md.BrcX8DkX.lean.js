@@ -1,0 +1,1 @@
+import{_ as e,o as a,c as r,a2 as s}from"./chunks/framework.Bs-RCab3.js";const p=JSON.parse('{"title":"學習地圖","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),o={name:"index.md"};function l(i,t,h,n,d,g){return a(),r("div",null,[...t[0]||(t[0]=[s("",16)])])}const S=e(o,[["render",l]]);export{p as __pageData,S as default};
